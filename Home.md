@@ -21,9 +21,9 @@
 # Index
 
 - **System and project**:
-    + [Project description]() `to do`
+    + [Project description](https://github.com/brunolcarli/Goblins-Server/wiki/Project-description) `in progress`
     + [Goals]() `to do`
-    + [Service architecture]() `to do`
+    + [Service architecture](https://github.com/brunolcarli/Goblins-Server/wiki/Service-Architecture) `in progress`
     + [Data models]() `to do`
     + [Techs]() `to do`
 - **API reference**:
