@@ -25,7 +25,7 @@
     + [Goals]() `to do`
     + [Service architecture](https://github.com/brunolcarli/Goblins-Server/wiki/Service-Architecture) `in progress`
     + [Data models]() `to do`
-    + [Techs]() `to do`
+    + [Techs](https://github.com/brunolcarli/Goblins-Server/network/dependencies)
 - **API reference**:
     + [Queries]() `to do`
     + [Mutations]() `to do`
