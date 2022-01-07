@@ -1,6 +1,10 @@
 **Page under development**
 The content may change in the future
 
+### Main global architecture
+
+![](https://i.ibb.co/2kPmLB5/main-architecture.png)
+
 
 # Classes and skills
 
