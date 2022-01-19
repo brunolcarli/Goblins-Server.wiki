@@ -23,12 +23,12 @@ This is an open source project that aims to develop a full Massive Multiplayer O
 
 ## Quick Index
 
-- [Game mechanics]() `to do`
-- [Characters]() `to do`
-- [Skills]() `to do`
-- [Map Scenarios]() `to do`
-- [Items]() `to do`
-- [NPCs]() `to do`
+- [Game mechanics](https://github.com/brunolcarli/Goblins-Server/wiki/Project-description#game-mechanics) `in progress`
+- [Characters](https://github.com/brunolcarli/Goblins-Server/wiki/Project-description#characters) `to do`
+- [Skills](https://github.com/brunolcarli/Goblins-Server/wiki/Project-description#skills) `to do`
+- [Map Scenarios](https://github.com/brunolcarli/Goblins-Server/wiki/Project-description#map-scenarios) `to do`
+- [Items](https://github.com/brunolcarli/Goblins-Server/wiki/Project-description#items) `to do`
+- [NPCs](https://github.com/brunolcarli/Goblins-Server/wiki/Project-description#npcs) `to do`
 
 
 ## Game Mechanics
@@ -49,6 +49,22 @@ The prototyped commands are splitted in:
     + This is a "main" action command, which allows to view and use habilities (skills)  or items aavailable on the character. The use allows to cast a skill on a available range and apply some damage and/or area of effect to all characters in range.
 
 ![UC_commands](https://i.ibb.co/vvtj0xZ/gb-commands.png)
+
+#### The grid field
+
+The game main frame is a grid of 48x48 pixels in which the sprite (of same proportion) must be centered:
+
+![GRID](https://i.ibb.co/zmbwpd3/gb-pixel-proportion.png)
+
+The use of items and skills are based in two attributes: **range** and **area of effect**.
+
+The **Range** says how many pixels (or blocks) you are allowed to reach. Supposing the character has a `range=3`, the character will reach `(48x48)*3=148px`:
+
+![grid_range](https://i.ibb.co/vLZ4YP7/gb-pixel-grid-range.png)
+
+The **Area of effect** is the area size in which the skill/item would be applied, this is calculated by a vector or radius operation. If a character is within the area of effect it will be affected. The area of effect must has a minimum size of a unique block (48x48px):
+
+![AREAOFEFFECT](https://i.ibb.co/K9dnmZt/gb-pixel-grid-area-of-effect.png)
 
 ## Characters
 
