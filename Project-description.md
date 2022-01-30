@@ -23,7 +23,7 @@ This is an open source project that aims to develop a full Massive Multiplayer O
 
 ## Quick Index
 
-- [Game mechanics](https://github.com/brunolcarli/Goblins-Server/wiki/Project-description#game-mechanics) `in progress`
+- [System architecture](https://github.com/brunolcarli/Goblins-Server/wiki/Project-description#system-architecture) `in progress`
 - [Characters](https://github.com/brunolcarli/Goblins-Server/wiki/Project-description#characters) `to do`
 - [Skills](https://github.com/brunolcarli/Goblins-Server/wiki/Project-description#skills) `to do`
 - [Map Scenarios](https://github.com/brunolcarli/Goblins-Server/wiki/Project-description#map-scenarios) `to do`
@@ -31,7 +31,7 @@ This is an open source project that aims to develop a full Massive Multiplayer O
 - [NPCs](https://github.com/brunolcarli/Goblins-Server/wiki/Project-description#npcs) `to do`
 
 
-## Game Mechanics
+## System Architecture
 
 At first instance, the game is **command based**. A text command should be sent from the client interface to the backend server. The server will then, validate and process the request, which could (or not) operate (read, update, delete, insert) over the database and may need to broadcast the updates to all clients, so they can update the frames. A simple view of this general mechanic may be ilustrated by the following use case:
 
@@ -68,9 +68,59 @@ The **Area of effect** is the area size in which the skill/item would be applied
 
 ## Characters
 
-`To do`
+`in progress`
 
 *List and describe all characters available for using, its attributes, special and unique features, sprites, story and everything that cover the uniqueness of the available characters**.
+
+### Magician
+
+![magician](https://i.ibb.co/2gNggFq/goblin-magician.png)
+
+| Class:    | Magician |
+|-----------|----------|
+| HP        | 120      |
+| MP        | 200      |
+| Strength  | 2        |
+| Defense   | 6        |
+| Magic     | 15       |
+| Spirit    | 14       |
+| Max Range | 1        |
+| movement  | 1        |
+| Luck      | 2        |
+
+### Ranger
+
+![Ranger](https://i.ibb.co/51b7ghr/goblin-ranger.png)
+
+| Class:    | Ranger   |
+|-----------|----------|
+| HP        | 150      |
+| MP        | 50       |
+| Strength  | 8        |
+| Defense   | 7        |
+| Magic     | 2        |
+| Spirit    | 2        |
+| Max Range | 5        |
+| Movement  | 2        |
+| Luck      | 5        |
+
+### Warrior
+
+![Warrior](https://i.ibb.co/M2TzBHz/goblin-warrior.png)
+
+
+| Class:    | Warrior  |
+|-----------|----------|
+| HP        | 300      |
+| MP        | 50       |
+| Strength  | 15       |
+| Defense   | 12       |
+| Magic     | 2        |
+| Spirit    | 3        |
+| Max Range | 1        |
+| movement  | 1        |
+| Luck      | 2        |
+
 
 ## Skills
 
