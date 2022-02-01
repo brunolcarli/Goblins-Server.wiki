@@ -33,6 +33,14 @@ This is an open source project that aims to develop a full Massive Multiplayer O
 
 ## System Architecture
 
+### Basic Usability
+
+A user may sign up our log in into the system, create, delete or choose a previous created character to play. The services will be spliited into servers so players may play together or separated in differente instances.
+
+![basic usability use case](https://i.ibb.co/DzDgGNy/Use-Case-gobal.png)
+
+
+### Service architecture
 At first instance, the game is **command based**. A text command should be sent from the client interface to the backend server. The server will then, validate and process the request, which could (or not) operate (read, update, delete, insert) over the database and may need to broadcast the updates to all clients, so they can update the frames. A simple view of this general mechanic may be ilustrated by the following use case:
 
 ![UC_broadcast](https://i.ibb.co/m0w1XxD/gb-broadcast.png)
