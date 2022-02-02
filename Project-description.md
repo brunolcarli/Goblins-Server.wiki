@@ -39,6 +39,10 @@ A user may sign up our log in into the system, create, delete or choose a previo
 
 ![basic usability use case](https://i.ibb.co/DzDgGNy/Use-Case-gobal.png)
 
+The following activity diagram below shows some more logon specification:
+
+![logon activity](https://i.ibb.co/fFRZGCF/activity-logon.png)
+
 
 ### Service architecture
 At first instance, the game is **command based**. A text command should be sent from the client interface to the backend server. The server will then, validate and process the request, which could (or not) operate (read, update, delete, insert) over the database and may need to broadcast the updates to all clients, so they can update the frames. A simple view of this general mechanic may be ilustrated by the following use case:
